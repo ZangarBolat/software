@@ -1,0 +1,18 @@
+{"events": {"E1": {"title": "Python Workshop", "capacity": 5}, "E2": {"title": "Career Fair", "capacity": 10}},
+ "cases": [
+ {"id":"T01","kind":"Normal","name":"Aida Sarsen","email":"aida@kbtu.kz","event":"E1","tickets":"2","exp":["CONFIRMED","OK","3"]},
+ {"id":"T02","kind":"Boundary (fills event exactly)","name":"Bek Nur","email":"bek@kbtu.kz","event":"E1","tickets":"3","exp":["CONFIRMED","OK","0"]},
+ {"id":"T03","kind":"Boundary (min tickets = 1)","name":"Dana Ali","email":"dana@kbtu.kz","event":"E2","tickets":"1","exp":["CONFIRMED","OK","9"]},
+ {"id":"T04","kind":"Boundary (max tickets = 3)","name":"Eldar Kim","email":"eldar@kbtu.kz","event":"E2","tickets":"3","exp":["CONFIRMED","OK","6"]},
+ {"id":"T05","kind":"Invalid (tickets = 4)","name":"Gani Omar","email":"gani@kbtu.kz","event":"E2","tickets":"4","exp":["REJECTED","ERR_TICKETS","-"]},
+ {"id":"T06","kind":"Invalid (tickets = 0)","name":"Gani Omar","email":"gani@kbtu.kz","event":"E2","tickets":"0","exp":["REJECTED","ERR_TICKETS","-"]},
+ {"id":"T07","kind":"Invalid (e-mail without @)","name":"Hana Ruz","email":"hana.kbtu.kz","event":"E2","tickets":"1","exp":["REJECTED","ERR_EMAIL","-"]},
+ {"id":"T08","kind":"Invalid (unknown event)","name":"Ivan Pak","email":"ivan@kbtu.kz","event":"E9","tickets":"1","exp":["REJECTED","ERR_EVENT","-"]},
+ {"id":"T09","kind":"Repeated operation (same person + event)","name":"Aida Sarsen","email":"aida@kbtu.kz","event":"E1","tickets":"1","exp":["REJECTED","ERR_DUPLICATE","0"]},
+ {"id":"T10","kind":"Full event -> waitlist","name":"Fatima Zhan","email":"fatima@kbtu.kz","event":"E1","tickets":"1","exp":["WAITLISTED","FULL","0"]},
+ {"id":"T11","kind":"Invalid (empty name)","name":"","email":"x@kbtu.kz","event":"E2","tickets":"1","exp":["REJECTED","ERR_NAME","-"]},
+ {"id":"T12","kind":"Repeated operation (e-mail upper case)","name":"Dana Ali","email":"DANA@KBTU.KZ","event":"E2","tickets":"1","exp":["REJECTED","ERR_DUPLICATE","6"]},
+ {"id":"T13","kind":"Invalid (name ends with new line)","name":"Jon\n","email":"jon@kbtu.kz","event":"E2","tickets":"1","exp":["REJECTED","ERR_NAME","-"]},
+ {"id":"T14","kind":"Invalid (tickets written as 2.0)","name":"Kair Sun","email":"kair@kbtu.kz","event":"E2","tickets":"2.0","exp":["REJECTED","ERR_TICKETS","-"]},
+ {"id":"T15","kind":"Normal after rejections (state intact)","name":"Lira Tay","email":"lira@kbtu.kz","event":"E2","tickets":"2","exp":["CONFIRMED","OK","4"]}
+ ]}

@@ -1,0 +1,11 @@
+F1 name with trailing newline            -> CONFIRMED/OK
+F1b e-mail with trailing newline         -> CONFIRMED/OK
+F2 e-mail case-insensitive duplicate     -> CONFIRMED/OK
+F3 Arabic-Indic digit tickets            -> CONFIRMED/OK
+F3b tickets ' 2 ' with spaces            -> CONFIRMED/OK
+F3c tickets '+2'                         -> CONFIRMED/OK
+F4 JSON null name                        -> CRASH TypeError
+F4b JSON float tickets 2.5               -> CONFIRMED/OK
+F4c JSON bool tickets true               -> CONFIRMED/OK
+F5 text tickets '2.5' crashes?           -> REJECTED/ERR_TICKETS
+F6 SQL-injection style name              -> REJECTED/ERR_NAME

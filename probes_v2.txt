@@ -1,0 +1,11 @@
+F1 name with trailing newline            -> REJECTED/ERR_NAME
+F1b e-mail with trailing newline         -> REJECTED/ERR_EMAIL
+F2 e-mail case-insensitive duplicate     -> REJECTED/ERR_DUPLICATE
+F3 Arabic-Indic digit tickets            -> REJECTED/ERR_TICKETS
+F3b tickets ' 2 ' with spaces            -> REJECTED/ERR_TICKETS
+F3c tickets '+2'                         -> REJECTED/ERR_TICKETS
+F4 JSON null name                        -> REJECTED/ERR_NAME
+F4b JSON float tickets 2.5               -> REJECTED/ERR_TICKETS
+F4c JSON bool tickets true               -> REJECTED/ERR_TICKETS
+F5 text tickets '2.5' crashes?           -> REJECTED/ERR_TICKETS
+F6 SQL-injection style name              -> REJECTED/ERR_NAME
